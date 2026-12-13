@@ -1,0 +1,12 @@
+# environment
+.venv/
+.env
+
+# caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# database: rebuilt from data/raw with scripts/update_data.py
+data/*.db
